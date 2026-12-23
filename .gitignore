@@ -1,2 +1,3 @@
 .env
-jyotiyantra.log
+jyotiyantra.log.env.*
+!.env.example
